@@ -16,8 +16,8 @@
 ### 5 latest Blogs posts
 <!-- HASHNODE:START -->
 - [New Models in Copilot: Who Decides, Who Pays and Who Has to Turn Them On](https://holgerimbery.blog/gpt-6-2-sol-astra-copilot-model-governance)
+- [Understanding Microsoft Copilot Licensing - Rev3](https://holgerimbery.blog/copilot-pricing-licenses-and-credits)
 - [Autopilot Has Its Own Identity and a Manager. Treat It Like a New Hire](https://holgerimbery.blog/copilot-autopilot-new-hire)
 - [Windows ML and Foundry Local on NVIDIA RTX Spark Laptops](https://holgerimbery.blog/windows-ml-nvidia-rtx-spark)
 - [Finally a Meter: Copilot Credit Cost Management in the Microsoft 365 Admin Center](https://holgerimbery.blog/copilot-credit-cost-management-admin-center)
-- [Ignite 2026 in Review for Customer Service and Process Architects](https://holgerimbery.blog/ignite-2026-customer-service-process-architecture)
 <!-- HASHNODE:END -->
