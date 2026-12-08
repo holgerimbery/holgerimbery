@@ -15,7 +15,7 @@
 
 ### 5 latest Blogs posts
 <!-- HASHNODE:START -->
-- [Since December 1, customers can buy Copilot without a Microsoft 365 subscription. But for architects, the real questions go beyond price: Who controls the data? What can Copilot access? This article explores what the standalone offer includes, what still requires Microsoft 365, and when standalone makes sense.](https://holgerimbery.blog/copilot-without-microsoft-365)
+- [Copilot Without Microsoft 365: What You Buy and What You Leave Behind](https://holgerimbery.blog/copilot-without-microsoft-365)
 - [New Models in Copilot: Who Decides, Who Pays and Who Has to Turn Them On](https://holgerimbery.blog/gpt-6-2-sol-astra-copilot-model-governance)
 - [Agent FinOps in the Microsoft Ecosystem - Rev3](https://holgerimbery.blog/agent-finops-microsoft-ecosystem)
 - [Understanding Microsoft Copilot Licensing - Rev3](https://holgerimbery.blog/copilot-pricing-licenses-and-credits)
